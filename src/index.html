@@ -1,70 +1,81 @@
-<!-- Location : /var/www/solidweb.org/data/solidweb.org/index.html -->
-<!doctype html>
-<html>
-  <head>
-  <meta charset="utf-8"/>
-    <link rel="stylesheet" href="/common/css/solid.css">
-    <title>Welcome to solidweb.org</title>
-      </head>
+<!-- Location : /var/www/solidweb.me/somewhereelse/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--<base href="https://solidweb.me/"/>-->
+<meta charset="utf-8"/>
+<link integrity = "" rel="stylesheet" href="./style.css">
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8"/>
+<meta name="author" content="Matthias Evering"/>
+<meta name="editor" content="Nano 3.2"/>
+<meta name="keywords" content="Solid, community solid server, css, webid, pod, solidweb.me, solidweb, Linked Data, Semantic Web, decentralization, W3C, meisdata"/>
+<meta name="description" content="solidweb.me provides a Community Solid Server. The Server is compliant to the Solid Specifications as described in the Technical Reports by the project."/>
+<link rel="icon" href="https://www.serverproject.de/favicon.ico" type="image/x-ico; charset=binary"/>
+<title>solidweb.me</title>
+<script defer="defer" src="/mashlib.min.js"></script>
+</head>
 <body class="index-page">
-  <div class="header">
+<div class="header">
     <div class="header-left">
-   <a href="https://solidos.solidcommunity.net/"><img class="logo-img" src="/common/img/solid-emblem.svg"></a> 
-   <!-- {{#if serverLogo}} -->
-       <!-- <img class="logo-img" src="{{serverLogo}}" /> -->
-     <!-- {{/if}} -->
+   <a href="https://solidweb.me/"><img class="logo-img" src="./solidemblem_new.svg"></a> 
     </div>
     <div class="header-center">
       <h1 class="title">Welcome to Solid prototype</h1>
     </div>
     <div class="header-right" id="loginStatusArea"></div>
-<a href = "https://github.com/SolidOS/userguide"><img src="https://solidweb.me/somewhereelse/qm.svg"></a>
+   <!-- <input type="button" onclick="window.location.href='./index3.html'" value="Log in" style="padding: 1em; border-radius:0.5em; font-size: 100%;background-color: #eef;">
+<input type="button" onclick="window.location.href='/idp/register/'" value="Sign up" style="padding: 1em; border-radius:0.5em; font-size: 100%;background-color: #efe;">-->
+<a href = "https://github.com/SolidOS/userguide"><img src="./qm.svg"></a>
   </div>
-    <div class="container" id="prototype">
+<div class="container" id="prototype">
 
     <h3 style="display:none" id="loggedIn" class="webId"></h3>
 
     <div class="content">
-          <p class="lead">
-        This is a prototype implementation of a Solid server.
-        It is a fully functional server, but there are no security or stability guarantees.
-        If you have not already done so, please register.
-	this service is experimental.
-<br /><dt font-color = "red">we are running mashlib 3.1.2</dt>
-      </p>
-<h2>Extended Information</h2>
-<p class="lead">- <a href="https://solidproject.org">Solid Project Site</a></p>
-<p class="lead">- <a href="https://github.com/solid">Solid Github Site</a></p>
-      <section>
-    <h2>Server info</h2>
-    <dl>
-      <dt>Name</dt>
-      <dd>solidweb.org</dd>
-      <dt>Description</dt>
-      <dd>an experimental Solid Server</dd>
-      <dt>Details</dt>
-          <dd>Running on <a href="https://github.com/nodeSolidServer/node-solid-server">Node Solid Server 6.0.0</a></dd>
-      <dt>Support</dt>
-      <dd><a href="https://gitlab.com/solidweb.org/support">Gitlab Support Group</a></dd>
-      <dd><a href="https://matrix.to/#/#solidweb-org_community:gitter.im">Matrix Support Chat</a></dd>
-      <dt>Terms and Conditions</dt>
-      <dd><a href="https://serverproject.de/files/solidweb_org_terms.txt">./terms.txt</a></dd>
-      <dt>Documentation</dt>
-      <dd><a href="https://gist.github.com/ewingson/c6e97a996aa51eac9f7fd1b7eaf14dc4">How it's done</a></dd>
-      <dt>License</dt>
-      <dd><a href="https://github.com/ewingson/solidweb.org/blob/master/LICENSE">MIT</a></dd>
-      <dt>Comment</dt>
-      <dd>This server has the <a href = "https://github.com/nodeSolidServer/node-solid-server/issues/1768">corsProxy</a> feature disabled.</dd>
-      <dd>Consider <a href = "https://solidcommunity.net/">solidcommunity.net</a> (<a href = "https://github.com/solid-contrib/pivot">Pivot</a>) or <a href = "https://solidweb.me/">solidweb.me</a> (<a href = "https://communitysolidserver.github.io/CommunitySolidServer/latest/">CSS</a>).</dd>
-      <dt>Who</dt>
-      <dd><a href = "https://meisdata.io">meisdata.io</a>. data hosted in <a href = "https://tools.keycdn.com/geo?host=solidweb.org">Strasbourg</a>.</dd>
-    </dl>
+<br />
+<div>This is a community project.<br />
+We provide a <a href = "https://communitysolidserver.github.io/CommunitySolidServer/latest/">Community Solid Server</a> in version <a href = "https://www.npmjs.com/package/@solid/community-server/v/7.2.0">7.2.0</a>, running mashlib 2.2.2. this is a secure storage, called Pod and a web identity, called WebId in the form <a href = "https://solidweb.me/testpro/profile/card#me">https://solidweb.me/testpro/profile/card#me</a>.
+</div>
+<br />
+<div>
+We are organized <a href = "https://www.w3.org/groups/cg/solid/">here</a> at the <a href = "https://www.w3.org/">W3C</a>.<br />
+Our main entry point is <a href = "https://solidproject.org/">https://solidproject.org/</a>.
+</div>
+<br />
+<div align = "center">
+<a href = "https://forum.solidproject.org/">forum</a><br />
+<a href = "https://github.com/solid/">github</a><br />
+<a href = "https://solidproject.org/TR">spec</a><br />
+<a href = "https://matrix.to/#/#solid_project:matrix.org">matrix</a><br />
+<a href = "https://vimeo.com/solidworld">solid world</a><br />
+<a href = "https://gitlab.com/solidweb.me/support">support</a><br />
+<a href = "https://www.w3.org/groups/wg/lws/">WG</a><br />
+<a href = "https://theodi.org">theODI</a><br />
+<a href = "https://www.meisdata.io/">org</a><br />
+<a href = "https://gist.github.com/ewingson/dbfee4d329c803aed0b0bd87e7a2fa00">howto</a><br />
+<a href = "https://github.com/serverproject-dev/solidweb.me/blob/main/LICENSE">license</a><br />
+<a href = "https://www.serverproject.de/files/solidweb_me_terms.txt">terms</a><br />
+<a href = "https://solidproject.solidcommunity.net/catalog/">resources</a><br />
+<a href = "https://jeff-zucker.solidcommunity.net/sp4/glossary-data.ttl">glossary1</a><br />
+<a href = "https://solidproject.solidcommunity.net/glossary">glossary2</a><br />
+<a href = "https://github.com/serverproject-dev/solidweb.me">code</a>
+<br /><br/>
+<div>
+current version of <a href = "https://solidweb.org">NSS</a><br />
+current version of <a href = "https://teamid.live">Pivot</a><br />
+current version of <a href = "https://solidweb.app">JSS</a>
+</div>
+<br /><br /><br /><br />
 <!-- <div align = "right"><img src="https://www.serverproject.de/june.png" width = "80" height = "80"></div> -->
-  </section>
-          </div> <!-- end content-->
+<br /><br /><br /><br /><br /><br /><br /><br />
+<hr />
+a project by <a href = "https://meisdata.io/">meisdata.io</a> 2021-2026 <a href = "https://tools.keycdn.com/geo?host=solidweb.me">Strasbourg</a>
+</div>
+</div> <!-- end content-->
             </div> <!-- end container-->
-            <script src="/mashlib.js"></script>
-                <script src="/common/js/index-buttons.mjs"></script>
+<!-- <script src="/mashlib.js"></script> -->
+<script src="/somewhereelse/button-helper.mjs"></script>
 </body>
 </html>
-
