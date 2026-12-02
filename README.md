@@ -5,6 +5,7 @@
 | Field        | Value |
 |--------------|-------|
 | url          | https://solidweb.me |
+| type         | Community Solid Server |
 | register     | https://solidweb.me/.account/login/password/register/ |
 | login        | https://solidweb.me/.account/login/password/ |
 | version      | 7.2.0 |
